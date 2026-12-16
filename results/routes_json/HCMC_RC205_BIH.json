@@ -1,0 +1,3019 @@
+{
+  "instance": "HCMC_RC205",
+  "family": "RC2",
+  "algorithm": "Deterministic multi-policy Best Insertion Heuristic (BIH)",
+  "best_seed_policy": "earliest_due",
+  "capacity": 50000.0,
+  "max_vehicles": 100,
+  "solution": {
+    "feasible": true,
+    "vehicles": 7,
+    "distance_km": 1551.9811000000002,
+    "travel_time_min": 2173.9516666666664,
+    "service_time_min": 600.0,
+    "elapsed_time_min": 3205.8366666666666,
+    "served_customers": 300,
+    "expected_customers": 300,
+    "capacity_valid": true,
+    "time_window_valid": true,
+    "route_return_valid": true,
+    "unique_service_valid": true,
+    "errors": []
+  },
+  "routes": [
+    {
+      "route_no": 1,
+      "nodes": [
+        0,
+        167,
+        175,
+        63,
+        154,
+        58,
+        62,
+        49,
+        161,
+        193,
+        125,
+        99,
+        47,
+        45,
+        52,
+        121,
+        124,
+        53,
+        46,
+        232,
+        48,
+        146,
+        141,
+        128,
+        134,
+        127,
+        136,
+        69,
+        68,
+        41,
+        40,
+        169,
+        86,
+        87,
+        90,
+        93,
+        70,
+        210,
+        237,
+        0
+      ],
+      "distance_km": 189.0858,
+      "travel_time_min": 249.951667,
+      "service_time_min": 76.0,
+      "elapsed_time_min": 341.616667,
+      "load": 49700.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 167,
+          "arrival_min": 0.818333,
+          "start_service_min": 3.0,
+          "departure_min": 5.0,
+          "load": 900.0
+        },
+        {
+          "position": 2,
+          "node": 175,
+          "arrival_min": 7.425,
+          "start_service_min": 10.0,
+          "departure_min": 12.0,
+          "load": 2200.0
+        },
+        {
+          "position": 3,
+          "node": 63,
+          "arrival_min": 13.965,
+          "start_service_min": 15.0,
+          "departure_min": 17.0,
+          "load": 3300.0
+        },
+        {
+          "position": 4,
+          "node": 154,
+          "arrival_min": 22.126667,
+          "start_service_min": 32.0,
+          "departure_min": 34.0,
+          "load": 5400.0
+        },
+        {
+          "position": 5,
+          "node": 58,
+          "arrival_min": 38.511667,
+          "start_service_min": 38.511667,
+          "departure_min": 40.511667,
+          "load": 7700.0
+        },
+        {
+          "position": 6,
+          "node": 62,
+          "arrival_min": 40.946667,
+          "start_service_min": 40.946667,
+          "departure_min": 42.946667,
+          "load": 9400.0
+        },
+        {
+          "position": 7,
+          "node": 49,
+          "arrival_min": 57.321667,
+          "start_service_min": 57.321667,
+          "departure_min": 59.321667,
+          "load": 10800.0
+        },
+        {
+          "position": 8,
+          "node": 161,
+          "arrival_min": 73.475,
+          "start_service_min": 73.475,
+          "departure_min": 75.475,
+          "load": 12200.0
+        },
+        {
+          "position": 9,
+          "node": 193,
+          "arrival_min": 90.841667,
+          "start_service_min": 90.841667,
+          "departure_min": 92.841667,
+          "load": 12700.0
+        },
+        {
+          "position": 10,
+          "node": 125,
+          "arrival_min": 100.273333,
+          "start_service_min": 100.273333,
+          "departure_min": 102.273333,
+          "load": 13700.0
+        },
+        {
+          "position": 11,
+          "node": 99,
+          "arrival_min": 114.415,
+          "start_service_min": 114.415,
+          "departure_min": 116.415,
+          "load": 14200.0
+        },
+        {
+          "position": 12,
+          "node": 47,
+          "arrival_min": 125.901667,
+          "start_service_min": 125.901667,
+          "departure_min": 127.901667,
+          "load": 16000.0
+        },
+        {
+          "position": 13,
+          "node": 45,
+          "arrival_min": 129.861667,
+          "start_service_min": 129.861667,
+          "departure_min": 131.861667,
+          "load": 17300.0
+        },
+        {
+          "position": 14,
+          "node": 52,
+          "arrival_min": 132.093333,
+          "start_service_min": 132.093333,
+          "departure_min": 134.093333,
+          "load": 19100.0
+        },
+        {
+          "position": 15,
+          "node": 121,
+          "arrival_min": 138.506667,
+          "start_service_min": 138.506667,
+          "departure_min": 140.506667,
+          "load": 21600.0
+        },
+        {
+          "position": 16,
+          "node": 124,
+          "arrival_min": 140.851667,
+          "start_service_min": 140.851667,
+          "departure_min": 142.851667,
+          "load": 24100.0
+        },
+        {
+          "position": 17,
+          "node": 53,
+          "arrival_min": 146.076667,
+          "start_service_min": 146.076667,
+          "departure_min": 148.076667,
+          "load": 24400.0
+        },
+        {
+          "position": 18,
+          "node": 46,
+          "arrival_min": 151.621667,
+          "start_service_min": 151.621667,
+          "departure_min": 153.621667,
+          "load": 26300.0
+        },
+        {
+          "position": 19,
+          "node": 232,
+          "arrival_min": 160.29,
+          "start_service_min": 160.29,
+          "departure_min": 162.29,
+          "load": 27300.0
+        },
+        {
+          "position": 20,
+          "node": 48,
+          "arrival_min": 171.613333,
+          "start_service_min": 171.613333,
+          "departure_min": 173.613333,
+          "load": 27400.0
+        },
+        {
+          "position": 21,
+          "node": 146,
+          "arrival_min": 186.99,
+          "start_service_min": 186.99,
+          "departure_min": 188.99,
+          "load": 27900.0
+        },
+        {
+          "position": 22,
+          "node": 141,
+          "arrival_min": 191.915,
+          "start_service_min": 191.915,
+          "departure_min": 193.915,
+          "load": 29600.0
+        },
+        {
+          "position": 23,
+          "node": 128,
+          "arrival_min": 203.133333,
+          "start_service_min": 203.133333,
+          "departure_min": 205.133333,
+          "load": 30700.0
+        },
+        {
+          "position": 24,
+          "node": 134,
+          "arrival_min": 205.21,
+          "start_service_min": 205.21,
+          "departure_min": 207.21,
+          "load": 32500.0
+        },
+        {
+          "position": 25,
+          "node": 127,
+          "arrival_min": 208.303333,
+          "start_service_min": 208.303333,
+          "departure_min": 210.303333,
+          "load": 33400.0
+        },
+        {
+          "position": 26,
+          "node": 136,
+          "arrival_min": 212.89,
+          "start_service_min": 212.89,
+          "departure_min": 214.89,
+          "load": 34600.0
+        },
+        {
+          "position": 27,
+          "node": 69,
+          "arrival_min": 222.83,
+          "start_service_min": 222.83,
+          "departure_min": 224.83,
+          "load": 36000.0
+        },
+        {
+          "position": 28,
+          "node": 68,
+          "arrival_min": 225.318333,
+          "start_service_min": 225.318333,
+          "departure_min": 227.318333,
+          "load": 37400.0
+        },
+        {
+          "position": 29,
+          "node": 41,
+          "arrival_min": 241.755,
+          "start_service_min": 241.755,
+          "departure_min": 243.755,
+          "load": 38800.0
+        },
+        {
+          "position": 30,
+          "node": 40,
+          "arrival_min": 246.373333,
+          "start_service_min": 246.373333,
+          "departure_min": 248.373333,
+          "load": 39700.0
+        },
+        {
+          "position": 31,
+          "node": 169,
+          "arrival_min": 257.895,
+          "start_service_min": 257.895,
+          "departure_min": 259.895,
+          "load": 40600.0
+        },
+        {
+          "position": 32,
+          "node": 86,
+          "arrival_min": 276.851667,
+          "start_service_min": 276.851667,
+          "departure_min": 278.851667,
+          "load": 42200.0
+        },
+        {
+          "position": 33,
+          "node": 87,
+          "arrival_min": 279.505,
+          "start_service_min": 279.505,
+          "departure_min": 281.505,
+          "load": 44400.0
+        },
+        {
+          "position": 34,
+          "node": 90,
+          "arrival_min": 283.306667,
+          "start_service_min": 283.306667,
+          "departure_min": 285.306667,
+          "load": 45600.0
+        },
+        {
+          "position": 35,
+          "node": 93,
+          "arrival_min": 288.566667,
+          "start_service_min": 288.566667,
+          "departure_min": 290.566667,
+          "load": 46100.0
+        },
+        {
+          "position": 36,
+          "node": 70,
+          "arrival_min": 305.508333,
+          "start_service_min": 305.508333,
+          "departure_min": 307.508333,
+          "load": 47100.0
+        },
+        {
+          "position": 37,
+          "node": 210,
+          "arrival_min": 314.958333,
+          "start_service_min": 314.958333,
+          "departure_min": 316.958333,
+          "load": 49000.0
+        },
+        {
+          "position": 38,
+          "node": 237,
+          "arrival_min": 327.145,
+          "start_service_min": 327.145,
+          "departure_min": 329.145,
+          "load": 49700.0
+        },
+        {
+          "position": 39,
+          "node": 0,
+          "arrival_min": 341.616667,
+          "start_service_min": 341.616667,
+          "departure_min": 341.616667,
+          "load": 49700.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 2,
+      "nodes": [
+        0,
+        9,
+        174,
+        85,
+        83,
+        82,
+        101,
+        123,
+        300,
+        6,
+        81,
+        221,
+        84,
+        178,
+        262,
+        172,
+        4,
+        5,
+        67,
+        274,
+        29,
+        292,
+        56,
+        246,
+        57,
+        277,
+        177,
+        38,
+        138,
+        115,
+        129,
+        116,
+        114,
+        106,
+        150,
+        143,
+        286,
+        275,
+        279,
+        276,
+        264,
+        298,
+        288,
+        228,
+        293,
+        283,
+        268,
+        289,
+        207,
+        0
+      ],
+      "distance_km": 225.7235,
+      "travel_time_min": 338.903333,
+      "service_time_min": 96.0,
+      "elapsed_time_min": 469.481667,
+      "load": 46000.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 9,
+          "arrival_min": 8.72,
+          "start_service_min": 34.0,
+          "departure_min": 36.0,
+          "load": 1600.0
+        },
+        {
+          "position": 2,
+          "node": 174,
+          "arrival_min": 40.663333,
+          "start_service_min": 41.0,
+          "departure_min": 43.0,
+          "load": 2800.0
+        },
+        {
+          "position": 3,
+          "node": 85,
+          "arrival_min": 48.06,
+          "start_service_min": 49.0,
+          "departure_min": 51.0,
+          "load": 4800.0
+        },
+        {
+          "position": 4,
+          "node": 83,
+          "arrival_min": 52.523333,
+          "start_service_min": 52.523333,
+          "departure_min": 54.523333,
+          "load": 6700.0
+        },
+        {
+          "position": 5,
+          "node": 82,
+          "arrival_min": 55.113333,
+          "start_service_min": 55.113333,
+          "departure_min": 57.113333,
+          "load": 8200.0
+        },
+        {
+          "position": 6,
+          "node": 101,
+          "arrival_min": 67.808333,
+          "start_service_min": 67.808333,
+          "departure_min": 69.808333,
+          "load": 8400.0
+        },
+        {
+          "position": 7,
+          "node": 123,
+          "arrival_min": 78.39,
+          "start_service_min": 78.39,
+          "departure_min": 80.39,
+          "load": 9300.0
+        },
+        {
+          "position": 8,
+          "node": 300,
+          "arrival_min": 87.623333,
+          "start_service_min": 87.623333,
+          "departure_min": 89.623333,
+          "load": 10200.0
+        },
+        {
+          "position": 9,
+          "node": 6,
+          "arrival_min": 97.13,
+          "start_service_min": 98.0,
+          "departure_min": 100.0,
+          "load": 12300.0
+        },
+        {
+          "position": 10,
+          "node": 81,
+          "arrival_min": 105.393333,
+          "start_service_min": 105.393333,
+          "departure_min": 107.393333,
+          "load": 13200.0
+        },
+        {
+          "position": 11,
+          "node": 221,
+          "arrival_min": 112.81,
+          "start_service_min": 112.81,
+          "departure_min": 114.81,
+          "load": 14200.0
+        },
+        {
+          "position": 12,
+          "node": 84,
+          "arrival_min": 119.393333,
+          "start_service_min": 119.393333,
+          "departure_min": 121.393333,
+          "load": 15200.0
+        },
+        {
+          "position": 13,
+          "node": 178,
+          "arrival_min": 128.115,
+          "start_service_min": 128.115,
+          "departure_min": 130.115,
+          "load": 16400.0
+        },
+        {
+          "position": 14,
+          "node": 262,
+          "arrival_min": 135.595,
+          "start_service_min": 135.595,
+          "departure_min": 137.595,
+          "load": 17200.0
+        },
+        {
+          "position": 15,
+          "node": 172,
+          "arrival_min": 144.146667,
+          "start_service_min": 144.146667,
+          "departure_min": 146.146667,
+          "load": 17800.0
+        },
+        {
+          "position": 16,
+          "node": 4,
+          "arrival_min": 152.003333,
+          "start_service_min": 152.003333,
+          "departure_min": 154.003333,
+          "load": 18800.0
+        },
+        {
+          "position": 17,
+          "node": 5,
+          "arrival_min": 157.16,
+          "start_service_min": 157.16,
+          "departure_min": 159.16,
+          "load": 19400.0
+        },
+        {
+          "position": 18,
+          "node": 67,
+          "arrival_min": 168.966667,
+          "start_service_min": 168.966667,
+          "departure_min": 170.966667,
+          "load": 19900.0
+        },
+        {
+          "position": 19,
+          "node": 274,
+          "arrival_min": 178.536667,
+          "start_service_min": 178.536667,
+          "departure_min": 180.536667,
+          "load": 21000.0
+        },
+        {
+          "position": 20,
+          "node": 29,
+          "arrival_min": 185.458333,
+          "start_service_min": 185.458333,
+          "departure_min": 187.458333,
+          "load": 21200.0
+        },
+        {
+          "position": 21,
+          "node": 292,
+          "arrival_min": 196.326667,
+          "start_service_min": 196.326667,
+          "departure_min": 198.326667,
+          "load": 22100.0
+        },
+        {
+          "position": 22,
+          "node": 56,
+          "arrival_min": 206.521667,
+          "start_service_min": 206.521667,
+          "departure_min": 208.521667,
+          "load": 23300.0
+        },
+        {
+          "position": 23,
+          "node": 246,
+          "arrival_min": 210.605,
+          "start_service_min": 210.605,
+          "departure_min": 212.605,
+          "load": 24500.0
+        },
+        {
+          "position": 24,
+          "node": 57,
+          "arrival_min": 213.828333,
+          "start_service_min": 213.828333,
+          "departure_min": 215.828333,
+          "load": 25800.0
+        },
+        {
+          "position": 25,
+          "node": 277,
+          "arrival_min": 218.13,
+          "start_service_min": 218.13,
+          "departure_min": 220.13,
+          "load": 26500.0
+        },
+        {
+          "position": 26,
+          "node": 177,
+          "arrival_min": 230.371667,
+          "start_service_min": 230.371667,
+          "departure_min": 232.371667,
+          "load": 26900.0
+        },
+        {
+          "position": 27,
+          "node": 38,
+          "arrival_min": 251.48,
+          "start_service_min": 251.48,
+          "departure_min": 253.48,
+          "load": 28400.0
+        },
+        {
+          "position": 28,
+          "node": 138,
+          "arrival_min": 272.441667,
+          "start_service_min": 272.441667,
+          "departure_min": 274.441667,
+          "load": 28800.0
+        },
+        {
+          "position": 29,
+          "node": 115,
+          "arrival_min": 282.298333,
+          "start_service_min": 282.298333,
+          "departure_min": 284.298333,
+          "load": 30200.0
+        },
+        {
+          "position": 30,
+          "node": 129,
+          "arrival_min": 294.086667,
+          "start_service_min": 294.086667,
+          "departure_min": 296.086667,
+          "load": 30400.0
+        },
+        {
+          "position": 31,
+          "node": 116,
+          "arrival_min": 306.445,
+          "start_service_min": 306.445,
+          "departure_min": 308.445,
+          "load": 31000.0
+        },
+        {
+          "position": 32,
+          "node": 114,
+          "arrival_min": 309.98,
+          "start_service_min": 309.98,
+          "departure_min": 311.98,
+          "load": 32400.0
+        },
+        {
+          "position": 33,
+          "node": 106,
+          "arrival_min": 318.638333,
+          "start_service_min": 318.638333,
+          "departure_min": 320.638333,
+          "load": 33100.0
+        },
+        {
+          "position": 34,
+          "node": 150,
+          "arrival_min": 331.581667,
+          "start_service_min": 331.581667,
+          "departure_min": 333.581667,
+          "load": 34200.0
+        },
+        {
+          "position": 35,
+          "node": 143,
+          "arrival_min": 334.585,
+          "start_service_min": 334.585,
+          "departure_min": 336.585,
+          "load": 35300.0
+        },
+        {
+          "position": 36,
+          "node": 286,
+          "arrival_min": 347.42,
+          "start_service_min": 347.42,
+          "departure_min": 349.42,
+          "load": 36600.0
+        },
+        {
+          "position": 37,
+          "node": 275,
+          "arrival_min": 355.016667,
+          "start_service_min": 355.016667,
+          "departure_min": 357.016667,
+          "load": 36700.0
+        },
+        {
+          "position": 38,
+          "node": 279,
+          "arrival_min": 363.53,
+          "start_service_min": 363.53,
+          "departure_min": 365.53,
+          "load": 37300.0
+        },
+        {
+          "position": 39,
+          "node": 276,
+          "arrival_min": 370.846667,
+          "start_service_min": 370.846667,
+          "departure_min": 372.846667,
+          "load": 38400.0
+        },
+        {
+          "position": 40,
+          "node": 264,
+          "arrival_min": 380.748333,
+          "start_service_min": 380.748333,
+          "departure_min": 382.748333,
+          "load": 39700.0
+        },
+        {
+          "position": 41,
+          "node": 298,
+          "arrival_min": 390.92,
+          "start_service_min": 390.92,
+          "departure_min": 392.92,
+          "load": 40100.0
+        },
+        {
+          "position": 42,
+          "node": 288,
+          "arrival_min": 402.848333,
+          "start_service_min": 410.0,
+          "departure_min": 412.0,
+          "load": 41600.0
+        },
+        {
+          "position": 43,
+          "node": 228,
+          "arrival_min": 422.226667,
+          "start_service_min": 422.226667,
+          "departure_min": 424.226667,
+          "load": 42700.0
+        },
+        {
+          "position": 44,
+          "node": 293,
+          "arrival_min": 429.755,
+          "start_service_min": 429.755,
+          "departure_min": 431.755,
+          "load": 43500.0
+        },
+        {
+          "position": 45,
+          "node": 283,
+          "arrival_min": 433.235,
+          "start_service_min": 433.235,
+          "departure_min": 435.235,
+          "load": 44400.0
+        },
+        {
+          "position": 46,
+          "node": 268,
+          "arrival_min": 441.953333,
+          "start_service_min": 441.953333,
+          "departure_min": 443.953333,
+          "load": 44800.0
+        },
+        {
+          "position": 47,
+          "node": 289,
+          "arrival_min": 446.2,
+          "start_service_min": 446.2,
+          "departure_min": 448.2,
+          "load": 45100.0
+        },
+        {
+          "position": 48,
+          "node": 207,
+          "arrival_min": 458.641667,
+          "start_service_min": 458.641667,
+          "departure_min": 460.641667,
+          "load": 46000.0
+        },
+        {
+          "position": 49,
+          "node": 0,
+          "arrival_min": 469.481667,
+          "start_service_min": 469.481667,
+          "departure_min": 469.481667,
+          "load": 46000.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 3,
+      "nodes": [
+        0,
+        109,
+        112,
+        110,
+        108,
+        111,
+        122,
+        17,
+        71,
+        117,
+        132,
+        145,
+        139,
+        147,
+        212,
+        73,
+        77,
+        273,
+        235,
+        245,
+        31,
+        236,
+        59,
+        278,
+        179,
+        247,
+        21,
+        22,
+        198,
+        260,
+        44,
+        165,
+        208,
+        180,
+        171,
+        213,
+        199,
+        187,
+        219,
+        183,
+        215,
+        258,
+        239,
+        0
+      ],
+      "distance_km": 225.1413,
+      "travel_time_min": 326.066667,
+      "service_time_min": 84.0,
+      "elapsed_time_min": 561.908333,
+      "load": 49300.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 109,
+          "arrival_min": 6.19,
+          "start_service_min": 24.0,
+          "departure_min": 26.0,
+          "load": 1200.0
+        },
+        {
+          "position": 2,
+          "node": 112,
+          "arrival_min": 28.353333,
+          "start_service_min": 28.353333,
+          "departure_min": 30.353333,
+          "load": 1800.0
+        },
+        {
+          "position": 3,
+          "node": 110,
+          "arrival_min": 31.956667,
+          "start_service_min": 55.0,
+          "departure_min": 57.0,
+          "load": 2500.0
+        },
+        {
+          "position": 4,
+          "node": 108,
+          "arrival_min": 58.456667,
+          "start_service_min": 58.456667,
+          "departure_min": 60.456667,
+          "load": 3700.0
+        },
+        {
+          "position": 5,
+          "node": 111,
+          "arrival_min": 60.726667,
+          "start_service_min": 60.726667,
+          "departure_min": 62.726667,
+          "load": 4700.0
+        },
+        {
+          "position": 6,
+          "node": 122,
+          "arrival_min": 72.378333,
+          "start_service_min": 72.378333,
+          "departure_min": 74.378333,
+          "load": 7000.0
+        },
+        {
+          "position": 7,
+          "node": 17,
+          "arrival_min": 84.726667,
+          "start_service_min": 84.726667,
+          "departure_min": 86.726667,
+          "load": 7800.0
+        },
+        {
+          "position": 8,
+          "node": 71,
+          "arrival_min": 100.868333,
+          "start_service_min": 101.0,
+          "departure_min": 103.0,
+          "load": 9200.0
+        },
+        {
+          "position": 9,
+          "node": 117,
+          "arrival_min": 110.913333,
+          "start_service_min": 110.913333,
+          "departure_min": 112.913333,
+          "load": 11500.0
+        },
+        {
+          "position": 10,
+          "node": 132,
+          "arrival_min": 123.301667,
+          "start_service_min": 123.301667,
+          "departure_min": 125.301667,
+          "load": 12000.0
+        },
+        {
+          "position": 11,
+          "node": 145,
+          "arrival_min": 134.968333,
+          "start_service_min": 134.968333,
+          "departure_min": 136.968333,
+          "load": 13200.0
+        },
+        {
+          "position": 12,
+          "node": 139,
+          "arrival_min": 138.275,
+          "start_service_min": 138.275,
+          "departure_min": 140.275,
+          "load": 14400.0
+        },
+        {
+          "position": 13,
+          "node": 147,
+          "arrival_min": 142.105,
+          "start_service_min": 142.105,
+          "departure_min": 144.105,
+          "load": 15800.0
+        },
+        {
+          "position": 14,
+          "node": 212,
+          "arrival_min": 154.243333,
+          "start_service_min": 154.243333,
+          "departure_min": 156.243333,
+          "load": 16400.0
+        },
+        {
+          "position": 15,
+          "node": 73,
+          "arrival_min": 170.238333,
+          "start_service_min": 170.238333,
+          "departure_min": 172.238333,
+          "load": 17700.0
+        },
+        {
+          "position": 16,
+          "node": 77,
+          "arrival_min": 177.166667,
+          "start_service_min": 177.166667,
+          "departure_min": 179.166667,
+          "load": 19100.0
+        },
+        {
+          "position": 17,
+          "node": 273,
+          "arrival_min": 188.183333,
+          "start_service_min": 188.183333,
+          "departure_min": 190.183333,
+          "load": 20500.0
+        },
+        {
+          "position": 18,
+          "node": 235,
+          "arrival_min": 202.563333,
+          "start_service_min": 202.563333,
+          "departure_min": 204.563333,
+          "load": 22100.0
+        },
+        {
+          "position": 19,
+          "node": 245,
+          "arrival_min": 207.718333,
+          "start_service_min": 207.718333,
+          "departure_min": 209.718333,
+          "load": 23300.0
+        },
+        {
+          "position": 20,
+          "node": 31,
+          "arrival_min": 216.025,
+          "start_service_min": 216.025,
+          "departure_min": 218.025,
+          "load": 26000.0
+        },
+        {
+          "position": 21,
+          "node": 236,
+          "arrival_min": 221.57,
+          "start_service_min": 221.57,
+          "departure_min": 223.57,
+          "load": 27200.0
+        },
+        {
+          "position": 22,
+          "node": 59,
+          "arrival_min": 230.423333,
+          "start_service_min": 230.423333,
+          "departure_min": 232.423333,
+          "load": 27800.0
+        },
+        {
+          "position": 23,
+          "node": 278,
+          "arrival_min": 232.87,
+          "start_service_min": 232.87,
+          "departure_min": 234.87,
+          "load": 28800.0
+        },
+        {
+          "position": 24,
+          "node": 179,
+          "arrival_min": 243.195,
+          "start_service_min": 243.195,
+          "departure_min": 245.195,
+          "load": 30300.0
+        },
+        {
+          "position": 25,
+          "node": 247,
+          "arrival_min": 247.88,
+          "start_service_min": 247.88,
+          "departure_min": 249.88,
+          "load": 30400.0
+        },
+        {
+          "position": 26,
+          "node": 21,
+          "arrival_min": 254.31,
+          "start_service_min": 254.31,
+          "departure_min": 256.31,
+          "load": 32200.0
+        },
+        {
+          "position": 27,
+          "node": 22,
+          "arrival_min": 258.666667,
+          "start_service_min": 258.666667,
+          "departure_min": 260.666667,
+          "load": 34000.0
+        },
+        {
+          "position": 28,
+          "node": 198,
+          "arrival_min": 273.551667,
+          "start_service_min": 273.551667,
+          "departure_min": 275.551667,
+          "load": 35300.0
+        },
+        {
+          "position": 29,
+          "node": 260,
+          "arrival_min": 284.535,
+          "start_service_min": 284.535,
+          "departure_min": 286.535,
+          "load": 35600.0
+        },
+        {
+          "position": 30,
+          "node": 44,
+          "arrival_min": 294.295,
+          "start_service_min": 294.295,
+          "departure_min": 296.295,
+          "load": 36900.0
+        },
+        {
+          "position": 31,
+          "node": 165,
+          "arrival_min": 305.818333,
+          "start_service_min": 305.818333,
+          "departure_min": 307.818333,
+          "load": 38500.0
+        },
+        {
+          "position": 32,
+          "node": 208,
+          "arrival_min": 316.373333,
+          "start_service_min": 316.373333,
+          "departure_min": 318.373333,
+          "load": 39100.0
+        },
+        {
+          "position": 33,
+          "node": 180,
+          "arrival_min": 325.853333,
+          "start_service_min": 325.853333,
+          "departure_min": 327.853333,
+          "load": 40200.0
+        },
+        {
+          "position": 34,
+          "node": 171,
+          "arrival_min": 338.835,
+          "start_service_min": 338.835,
+          "departure_min": 340.835,
+          "load": 41100.0
+        },
+        {
+          "position": 35,
+          "node": 213,
+          "arrival_min": 354.1,
+          "start_service_min": 390.0,
+          "departure_min": 392.0,
+          "load": 41900.0
+        },
+        {
+          "position": 36,
+          "node": 199,
+          "arrival_min": 405.805,
+          "start_service_min": 408.0,
+          "departure_min": 410.0,
+          "load": 42700.0
+        },
+        {
+          "position": 37,
+          "node": 187,
+          "arrival_min": 438.341667,
+          "start_service_min": 438.341667,
+          "departure_min": 440.341667,
+          "load": 44000.0
+        },
+        {
+          "position": 38,
+          "node": 219,
+          "arrival_min": 445.371667,
+          "start_service_min": 445.371667,
+          "departure_min": 447.371667,
+          "load": 44900.0
+        },
+        {
+          "position": 39,
+          "node": 183,
+          "arrival_min": 455.383333,
+          "start_service_min": 455.383333,
+          "departure_min": 457.383333,
+          "load": 45600.0
+        },
+        {
+          "position": 40,
+          "node": 215,
+          "arrival_min": 463.238333,
+          "start_service_min": 536.0,
+          "departure_min": 538.0,
+          "load": 47100.0
+        },
+        {
+          "position": 41,
+          "node": 258,
+          "arrival_min": 545.773333,
+          "start_service_min": 545.773333,
+          "departure_min": 547.773333,
+          "load": 48100.0
+        },
+        {
+          "position": 42,
+          "node": 239,
+          "arrival_min": 551.816667,
+          "start_service_min": 551.816667,
+          "departure_min": 553.816667,
+          "load": 49300.0
+        },
+        {
+          "position": 43,
+          "node": 0,
+          "arrival_min": 561.908333,
+          "start_service_min": 561.908333,
+          "departure_min": 561.908333,
+          "load": 49300.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 4,
+      "nodes": [
+        0,
+        205,
+        16,
+        15,
+        202,
+        11,
+        66,
+        20,
+        35,
+        26,
+        28,
+        296,
+        270,
+        34,
+        30,
+        263,
+        290,
+        42,
+        36,
+        159,
+        118,
+        55,
+        51,
+        50,
+        54,
+        281,
+        252,
+        131,
+        130,
+        133,
+        72,
+        142,
+        233,
+        271,
+        135,
+        224,
+        295,
+        244,
+        297,
+        168,
+        266,
+        251,
+        182,
+        267,
+        242,
+        162,
+        188,
+        250,
+        0
+      ],
+      "distance_km": 227.1961,
+      "travel_time_min": 314.745,
+      "service_time_min": 94.0,
+      "elapsed_time_min": 466.696667,
+      "load": 49900.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 205,
+          "arrival_min": 10.163333,
+          "start_service_min": 40.0,
+          "departure_min": 42.0,
+          "load": 1500.0
+        },
+        {
+          "position": 2,
+          "node": 16,
+          "arrival_min": 50.23,
+          "start_service_min": 52.0,
+          "departure_min": 54.0,
+          "load": 3500.0
+        },
+        {
+          "position": 3,
+          "node": 15,
+          "arrival_min": 54.531667,
+          "start_service_min": 54.531667,
+          "departure_min": 56.531667,
+          "load": 5400.0
+        },
+        {
+          "position": 4,
+          "node": 202,
+          "arrival_min": 70.203333,
+          "start_service_min": 70.203333,
+          "departure_min": 72.203333,
+          "load": 6600.0
+        },
+        {
+          "position": 5,
+          "node": 11,
+          "arrival_min": 84.863333,
+          "start_service_min": 84.863333,
+          "departure_min": 86.863333,
+          "load": 7900.0
+        },
+        {
+          "position": 6,
+          "node": 66,
+          "arrival_min": 102.843333,
+          "start_service_min": 103.0,
+          "departure_min": 105.0,
+          "load": 8300.0
+        },
+        {
+          "position": 7,
+          "node": 20,
+          "arrival_min": 110.721667,
+          "start_service_min": 110.721667,
+          "departure_min": 112.721667,
+          "load": 8600.0
+        },
+        {
+          "position": 8,
+          "node": 35,
+          "arrival_min": 115.056667,
+          "start_service_min": 115.056667,
+          "departure_min": 117.056667,
+          "load": 9700.0
+        },
+        {
+          "position": 9,
+          "node": 26,
+          "arrival_min": 119.67,
+          "start_service_min": 119.67,
+          "departure_min": 121.67,
+          "load": 11100.0
+        },
+        {
+          "position": 10,
+          "node": 28,
+          "arrival_min": 123.766667,
+          "start_service_min": 123.766667,
+          "departure_min": 125.766667,
+          "load": 12400.0
+        },
+        {
+          "position": 11,
+          "node": 296,
+          "arrival_min": 129.428333,
+          "start_service_min": 129.428333,
+          "departure_min": 131.428333,
+          "load": 13200.0
+        },
+        {
+          "position": 12,
+          "node": 270,
+          "arrival_min": 134.985,
+          "start_service_min": 134.985,
+          "departure_min": 136.985,
+          "load": 14100.0
+        },
+        {
+          "position": 13,
+          "node": 34,
+          "arrival_min": 143.258333,
+          "start_service_min": 143.258333,
+          "departure_min": 145.258333,
+          "load": 15200.0
+        },
+        {
+          "position": 14,
+          "node": 30,
+          "arrival_min": 145.905,
+          "start_service_min": 145.905,
+          "departure_min": 147.905,
+          "load": 16700.0
+        },
+        {
+          "position": 15,
+          "node": 263,
+          "arrival_min": 154.07,
+          "start_service_min": 154.07,
+          "departure_min": 156.07,
+          "load": 18100.0
+        },
+        {
+          "position": 16,
+          "node": 290,
+          "arrival_min": 159.226667,
+          "start_service_min": 159.226667,
+          "departure_min": 161.226667,
+          "load": 19300.0
+        },
+        {
+          "position": 17,
+          "node": 42,
+          "arrival_min": 166.883333,
+          "start_service_min": 166.883333,
+          "departure_min": 168.883333,
+          "load": 21700.0
+        },
+        {
+          "position": 18,
+          "node": 36,
+          "arrival_min": 170.205,
+          "start_service_min": 170.205,
+          "departure_min": 172.205,
+          "load": 22800.0
+        },
+        {
+          "position": 19,
+          "node": 159,
+          "arrival_min": 179.681667,
+          "start_service_min": 179.681667,
+          "departure_min": 181.681667,
+          "load": 23300.0
+        },
+        {
+          "position": 20,
+          "node": 118,
+          "arrival_min": 195.61,
+          "start_service_min": 195.61,
+          "departure_min": 197.61,
+          "load": 24500.0
+        },
+        {
+          "position": 21,
+          "node": 55,
+          "arrival_min": 204.255,
+          "start_service_min": 204.255,
+          "departure_min": 206.255,
+          "load": 25200.0
+        },
+        {
+          "position": 22,
+          "node": 51,
+          "arrival_min": 208.043333,
+          "start_service_min": 208.043333,
+          "departure_min": 210.043333,
+          "load": 26200.0
+        },
+        {
+          "position": 23,
+          "node": 50,
+          "arrival_min": 212.355,
+          "start_service_min": 212.355,
+          "departure_min": 214.355,
+          "load": 28300.0
+        },
+        {
+          "position": 24,
+          "node": 54,
+          "arrival_min": 215.243333,
+          "start_service_min": 215.243333,
+          "departure_min": 217.243333,
+          "load": 29400.0
+        },
+        {
+          "position": 25,
+          "node": 281,
+          "arrival_min": 224.4,
+          "start_service_min": 224.4,
+          "departure_min": 226.4,
+          "load": 30000.0
+        },
+        {
+          "position": 26,
+          "node": 252,
+          "arrival_min": 242.821667,
+          "start_service_min": 242.821667,
+          "departure_min": 244.821667,
+          "load": 30400.0
+        },
+        {
+          "position": 27,
+          "node": 131,
+          "arrival_min": 257.025,
+          "start_service_min": 257.025,
+          "departure_min": 259.025,
+          "load": 32100.0
+        },
+        {
+          "position": 28,
+          "node": 130,
+          "arrival_min": 260.99,
+          "start_service_min": 260.99,
+          "departure_min": 262.99,
+          "load": 32500.0
+        },
+        {
+          "position": 29,
+          "node": 133,
+          "arrival_min": 263.551667,
+          "start_service_min": 263.551667,
+          "departure_min": 265.551667,
+          "load": 34400.0
+        },
+        {
+          "position": 30,
+          "node": 72,
+          "arrival_min": 272.096667,
+          "start_service_min": 272.096667,
+          "departure_min": 274.096667,
+          "load": 34900.0
+        },
+        {
+          "position": 31,
+          "node": 142,
+          "arrival_min": 287.543333,
+          "start_service_min": 287.543333,
+          "departure_min": 289.543333,
+          "load": 36200.0
+        },
+        {
+          "position": 32,
+          "node": 233,
+          "arrival_min": 293.491667,
+          "start_service_min": 293.491667,
+          "departure_min": 295.491667,
+          "load": 36900.0
+        },
+        {
+          "position": 33,
+          "node": 271,
+          "arrival_min": 303.546667,
+          "start_service_min": 303.546667,
+          "departure_min": 305.546667,
+          "load": 37700.0
+        },
+        {
+          "position": 34,
+          "node": 135,
+          "arrival_min": 313.805,
+          "start_service_min": 313.805,
+          "departure_min": 315.805,
+          "load": 38700.0
+        },
+        {
+          "position": 35,
+          "node": 224,
+          "arrival_min": 329.258333,
+          "start_service_min": 329.258333,
+          "departure_min": 331.258333,
+          "load": 39200.0
+        },
+        {
+          "position": 36,
+          "node": 295,
+          "arrival_min": 336.71,
+          "start_service_min": 336.71,
+          "departure_min": 338.71,
+          "load": 40300.0
+        },
+        {
+          "position": 37,
+          "node": 244,
+          "arrival_min": 353.215,
+          "start_service_min": 353.215,
+          "departure_min": 355.215,
+          "load": 41400.0
+        },
+        {
+          "position": 38,
+          "node": 297,
+          "arrival_min": 357.958333,
+          "start_service_min": 357.958333,
+          "departure_min": 359.958333,
+          "load": 42000.0
+        },
+        {
+          "position": 39,
+          "node": 168,
+          "arrival_min": 365.126667,
+          "start_service_min": 365.126667,
+          "departure_min": 367.126667,
+          "load": 42900.0
+        },
+        {
+          "position": 40,
+          "node": 266,
+          "arrival_min": 370.853333,
+          "start_service_min": 370.853333,
+          "departure_min": 372.853333,
+          "load": 44200.0
+        },
+        {
+          "position": 41,
+          "node": 251,
+          "arrival_min": 385.078333,
+          "start_service_min": 385.078333,
+          "departure_min": 387.078333,
+          "load": 44900.0
+        },
+        {
+          "position": 42,
+          "node": 182,
+          "arrival_min": 394.811667,
+          "start_service_min": 421.0,
+          "departure_min": 423.0,
+          "load": 45700.0
+        },
+        {
+          "position": 43,
+          "node": 267,
+          "arrival_min": 423.211667,
+          "start_service_min": 423.211667,
+          "departure_min": 425.211667,
+          "load": 46700.0
+        },
+        {
+          "position": 44,
+          "node": 242,
+          "arrival_min": 433.011667,
+          "start_service_min": 433.011667,
+          "departure_min": 435.011667,
+          "load": 47900.0
+        },
+        {
+          "position": 45,
+          "node": 162,
+          "arrival_min": 441.091667,
+          "start_service_min": 441.091667,
+          "departure_min": 443.091667,
+          "load": 48300.0
+        },
+        {
+          "position": 46,
+          "node": 188,
+          "arrival_min": 444.751667,
+          "start_service_min": 444.751667,
+          "departure_min": 446.751667,
+          "load": 49100.0
+        },
+        {
+          "position": 47,
+          "node": 250,
+          "arrival_min": 454.62,
+          "start_service_min": 454.62,
+          "departure_min": 456.62,
+          "load": 49900.0
+        },
+        {
+          "position": 48,
+          "node": 0,
+          "arrival_min": 466.696667,
+          "start_service_min": 466.696667,
+          "departure_min": 466.696667,
+          "load": 49900.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 5,
+      "nodes": [
+        0,
+        65,
+        151,
+        153,
+        39,
+        265,
+        61,
+        103,
+        102,
+        211,
+        3,
+        173,
+        220,
+        294,
+        197,
+        185,
+        97,
+        105,
+        181,
+        222,
+        2,
+        176,
+        282,
+        98,
+        204,
+        104,
+        158,
+        100,
+        186,
+        284,
+        155,
+        160,
+        241,
+        152,
+        249,
+        248,
+        259,
+        257,
+        163,
+        184,
+        189,
+        200,
+        191,
+        254,
+        0
+      ],
+      "distance_km": 260.6582,
+      "travel_time_min": 337.005,
+      "service_time_min": 86.0,
+      "elapsed_time_min": 526.84,
+      "load": 46800.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 65,
+          "arrival_min": 4.955,
+          "start_service_min": 50.0,
+          "departure_min": 52.0,
+          "load": 2500.0
+        },
+        {
+          "position": 2,
+          "node": 151,
+          "arrival_min": 59.783333,
+          "start_service_min": 59.783333,
+          "departure_min": 61.783333,
+          "load": 3600.0
+        },
+        {
+          "position": 3,
+          "node": 153,
+          "arrival_min": 66.638333,
+          "start_service_min": 66.638333,
+          "departure_min": 68.638333,
+          "load": 4200.0
+        },
+        {
+          "position": 4,
+          "node": 39,
+          "arrival_min": 87.051667,
+          "start_service_min": 87.051667,
+          "departure_min": 89.051667,
+          "load": 5700.0
+        },
+        {
+          "position": 5,
+          "node": 265,
+          "arrival_min": 98.353333,
+          "start_service_min": 98.353333,
+          "departure_min": 100.353333,
+          "load": 6400.0
+        },
+        {
+          "position": 6,
+          "node": 61,
+          "arrival_min": 102.27,
+          "start_service_min": 102.27,
+          "departure_min": 104.27,
+          "load": 7300.0
+        },
+        {
+          "position": 7,
+          "node": 103,
+          "arrival_min": 115.126667,
+          "start_service_min": 115.126667,
+          "departure_min": 117.126667,
+          "load": 9300.0
+        },
+        {
+          "position": 8,
+          "node": 102,
+          "arrival_min": 117.376667,
+          "start_service_min": 117.376667,
+          "departure_min": 119.376667,
+          "load": 10400.0
+        },
+        {
+          "position": 9,
+          "node": 211,
+          "arrival_min": 126.38,
+          "start_service_min": 126.38,
+          "departure_min": 128.38,
+          "load": 11200.0
+        },
+        {
+          "position": 10,
+          "node": 3,
+          "arrival_min": 141.351667,
+          "start_service_min": 141.351667,
+          "departure_min": 143.351667,
+          "load": 12100.0
+        },
+        {
+          "position": 11,
+          "node": 173,
+          "arrival_min": 147.696667,
+          "start_service_min": 147.696667,
+          "departure_min": 149.696667,
+          "load": 12600.0
+        },
+        {
+          "position": 12,
+          "node": 220,
+          "arrival_min": 161.171667,
+          "start_service_min": 161.171667,
+          "departure_min": 163.171667,
+          "load": 13000.0
+        },
+        {
+          "position": 13,
+          "node": 294,
+          "arrival_min": 175.231667,
+          "start_service_min": 175.231667,
+          "departure_min": 177.231667,
+          "load": 14400.0
+        },
+        {
+          "position": 14,
+          "node": 197,
+          "arrival_min": 186.851667,
+          "start_service_min": 186.851667,
+          "departure_min": 188.851667,
+          "load": 15200.0
+        },
+        {
+          "position": 15,
+          "node": 185,
+          "arrival_min": 198.983333,
+          "start_service_min": 198.983333,
+          "departure_min": 200.983333,
+          "load": 16200.0
+        },
+        {
+          "position": 16,
+          "node": 97,
+          "arrival_min": 206.283333,
+          "start_service_min": 206.283333,
+          "departure_min": 208.283333,
+          "load": 18400.0
+        },
+        {
+          "position": 17,
+          "node": 105,
+          "arrival_min": 208.548333,
+          "start_service_min": 208.548333,
+          "departure_min": 210.548333,
+          "load": 19500.0
+        },
+        {
+          "position": 18,
+          "node": 181,
+          "arrival_min": 221.188333,
+          "start_service_min": 221.188333,
+          "departure_min": 223.188333,
+          "load": 20100.0
+        },
+        {
+          "position": 19,
+          "node": 222,
+          "arrival_min": 235.236667,
+          "start_service_min": 235.236667,
+          "departure_min": 237.236667,
+          "load": 20600.0
+        },
+        {
+          "position": 20,
+          "node": 2,
+          "arrival_min": 243.03,
+          "start_service_min": 243.03,
+          "departure_min": 245.03,
+          "load": 22300.0
+        },
+        {
+          "position": 21,
+          "node": 176,
+          "arrival_min": 249.565,
+          "start_service_min": 249.565,
+          "departure_min": 251.565,
+          "load": 23200.0
+        },
+        {
+          "position": 22,
+          "node": 282,
+          "arrival_min": 255.353333,
+          "start_service_min": 255.353333,
+          "departure_min": 257.353333,
+          "load": 24200.0
+        },
+        {
+          "position": 23,
+          "node": 98,
+          "arrival_min": 265.393333,
+          "start_service_min": 265.393333,
+          "departure_min": 267.393333,
+          "load": 26000.0
+        },
+        {
+          "position": 24,
+          "node": 204,
+          "arrival_min": 274.426667,
+          "start_service_min": 274.426667,
+          "departure_min": 276.426667,
+          "load": 26600.0
+        },
+        {
+          "position": 25,
+          "node": 104,
+          "arrival_min": 282.43,
+          "start_service_min": 282.43,
+          "departure_min": 284.43,
+          "load": 27900.0
+        },
+        {
+          "position": 26,
+          "node": 158,
+          "arrival_min": 291.861667,
+          "start_service_min": 291.861667,
+          "departure_min": 293.861667,
+          "load": 29200.0
+        },
+        {
+          "position": 27,
+          "node": 100,
+          "arrival_min": 303.135,
+          "start_service_min": 303.135,
+          "departure_min": 305.135,
+          "load": 30400.0
+        },
+        {
+          "position": 28,
+          "node": 186,
+          "arrival_min": 317.395,
+          "start_service_min": 317.395,
+          "departure_min": 319.395,
+          "load": 31500.0
+        },
+        {
+          "position": 29,
+          "node": 284,
+          "arrival_min": 328.326667,
+          "start_service_min": 328.326667,
+          "departure_min": 330.326667,
+          "load": 32800.0
+        },
+        {
+          "position": 30,
+          "node": 155,
+          "arrival_min": 335.713333,
+          "start_service_min": 335.713333,
+          "departure_min": 337.713333,
+          "load": 32900.0
+        },
+        {
+          "position": 31,
+          "node": 160,
+          "arrival_min": 345.428333,
+          "start_service_min": 345.428333,
+          "departure_min": 347.428333,
+          "load": 33500.0
+        },
+        {
+          "position": 32,
+          "node": 241,
+          "arrival_min": 352.321667,
+          "start_service_min": 352.321667,
+          "departure_min": 354.321667,
+          "load": 34800.0
+        },
+        {
+          "position": 33,
+          "node": 152,
+          "arrival_min": 360.373333,
+          "start_service_min": 374.0,
+          "departure_min": 376.0,
+          "load": 35700.0
+        },
+        {
+          "position": 34,
+          "node": 249,
+          "arrival_min": 387.196667,
+          "start_service_min": 387.196667,
+          "departure_min": 389.196667,
+          "load": 36800.0
+        },
+        {
+          "position": 35,
+          "node": 248,
+          "arrival_min": 395.186667,
+          "start_service_min": 395.186667,
+          "departure_min": 397.186667,
+          "load": 37600.0
+        },
+        {
+          "position": 36,
+          "node": 259,
+          "arrival_min": 407.443333,
+          "start_service_min": 407.443333,
+          "departure_min": 409.443333,
+          "load": 38200.0
+        },
+        {
+          "position": 37,
+          "node": 257,
+          "arrival_min": 414.358333,
+          "start_service_min": 414.358333,
+          "departure_min": 416.358333,
+          "load": 39700.0
+        },
+        {
+          "position": 38,
+          "node": 163,
+          "arrival_min": 420.48,
+          "start_service_min": 420.48,
+          "departure_min": 422.48,
+          "load": 40700.0
+        },
+        {
+          "position": 39,
+          "node": 184,
+          "arrival_min": 429.933333,
+          "start_service_min": 431.0,
+          "departure_min": 433.0,
+          "load": 41800.0
+        },
+        {
+          "position": 40,
+          "node": 189,
+          "arrival_min": 441.251667,
+          "start_service_min": 452.0,
+          "departure_min": 454.0,
+          "load": 42900.0
+        },
+        {
+          "position": 41,
+          "node": 200,
+          "arrival_min": 469.651667,
+          "start_service_min": 503.0,
+          "departure_min": 505.0,
+          "load": 44400.0
+        },
+        {
+          "position": 42,
+          "node": 191,
+          "arrival_min": 511.723333,
+          "start_service_min": 511.723333,
+          "departure_min": 513.723333,
+          "load": 45100.0
+        },
+        {
+          "position": 43,
+          "node": 254,
+          "arrival_min": 522.216667,
+          "start_service_min": 522.216667,
+          "departure_min": 524.216667,
+          "load": 46800.0
+        },
+        {
+          "position": 44,
+          "node": 0,
+          "arrival_min": 526.84,
+          "start_service_min": 526.84,
+          "departure_min": 526.84,
+          "load": 46800.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 6,
+      "nodes": [
+        0,
+        64,
+        25,
+        24,
+        37,
+        240,
+        60,
+        7,
+        206,
+        164,
+        12,
+        75,
+        88,
+        94,
+        89,
+        91,
+        95,
+        92,
+        113,
+        156,
+        137,
+        255,
+        107,
+        218,
+        190,
+        253,
+        214,
+        78,
+        80,
+        79,
+        74,
+        225,
+        230,
+        256,
+        217,
+        166,
+        192,
+        201,
+        269,
+        209,
+        229,
+        234,
+        231,
+        238,
+        226,
+        299,
+        291,
+        0
+      ],
+      "distance_km": 259.2341,
+      "travel_time_min": 376.805,
+      "service_time_min": 92.0,
+      "elapsed_time_min": 504.608333,
+      "load": 46000.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 64,
+          "arrival_min": 4.14,
+          "start_service_min": 16.0,
+          "departure_min": 18.0,
+          "load": 200.0
+        },
+        {
+          "position": 2,
+          "node": 25,
+          "arrival_min": 23.515,
+          "start_service_min": 36.0,
+          "departure_min": 38.0,
+          "load": 1100.0
+        },
+        {
+          "position": 3,
+          "node": 24,
+          "arrival_min": 40.836667,
+          "start_service_min": 40.836667,
+          "departure_min": 42.836667,
+          "load": 2000.0
+        },
+        {
+          "position": 4,
+          "node": 37,
+          "arrival_min": 55.986667,
+          "start_service_min": 55.986667,
+          "departure_min": 57.986667,
+          "load": 3100.0
+        },
+        {
+          "position": 5,
+          "node": 240,
+          "arrival_min": 68.915,
+          "start_service_min": 72.0,
+          "departure_min": 74.0,
+          "load": 3500.0
+        },
+        {
+          "position": 6,
+          "node": 60,
+          "arrival_min": 87.761667,
+          "start_service_min": 87.761667,
+          "departure_min": 89.761667,
+          "load": 4300.0
+        },
+        {
+          "position": 7,
+          "node": 7,
+          "arrival_min": 101.015,
+          "start_service_min": 101.015,
+          "departure_min": 103.015,
+          "load": 5900.0
+        },
+        {
+          "position": 8,
+          "node": 206,
+          "arrival_min": 119.515,
+          "start_service_min": 119.515,
+          "departure_min": 121.515,
+          "load": 7400.0
+        },
+        {
+          "position": 9,
+          "node": 164,
+          "arrival_min": 140.735,
+          "start_service_min": 140.735,
+          "departure_min": 142.735,
+          "load": 8400.0
+        },
+        {
+          "position": 10,
+          "node": 12,
+          "arrival_min": 147.963333,
+          "start_service_min": 147.963333,
+          "departure_min": 149.963333,
+          "load": 10000.0
+        },
+        {
+          "position": 11,
+          "node": 75,
+          "arrival_min": 172.16,
+          "start_service_min": 172.16,
+          "departure_min": 174.16,
+          "load": 10900.0
+        },
+        {
+          "position": 12,
+          "node": 88,
+          "arrival_min": 185.503333,
+          "start_service_min": 185.503333,
+          "departure_min": 187.503333,
+          "load": 11700.0
+        },
+        {
+          "position": 13,
+          "node": 94,
+          "arrival_min": 190.461667,
+          "start_service_min": 190.461667,
+          "departure_min": 192.461667,
+          "load": 12500.0
+        },
+        {
+          "position": 14,
+          "node": 89,
+          "arrival_min": 192.461667,
+          "start_service_min": 192.461667,
+          "departure_min": 194.461667,
+          "load": 15000.0
+        },
+        {
+          "position": 15,
+          "node": 91,
+          "arrival_min": 198.208333,
+          "start_service_min": 198.208333,
+          "departure_min": 200.208333,
+          "load": 16100.0
+        },
+        {
+          "position": 16,
+          "node": 95,
+          "arrival_min": 201.465,
+          "start_service_min": 201.465,
+          "departure_min": 203.465,
+          "load": 18100.0
+        },
+        {
+          "position": 17,
+          "node": 92,
+          "arrival_min": 207.061667,
+          "start_service_min": 207.061667,
+          "departure_min": 209.061667,
+          "load": 18900.0
+        },
+        {
+          "position": 18,
+          "node": 113,
+          "arrival_min": 219.666667,
+          "start_service_min": 219.666667,
+          "departure_min": 221.666667,
+          "load": 20300.0
+        },
+        {
+          "position": 19,
+          "node": 156,
+          "arrival_min": 224.691667,
+          "start_service_min": 224.691667,
+          "departure_min": 226.691667,
+          "load": 22100.0
+        },
+        {
+          "position": 20,
+          "node": 137,
+          "arrival_min": 232.161667,
+          "start_service_min": 232.161667,
+          "departure_min": 234.161667,
+          "load": 23500.0
+        },
+        {
+          "position": 21,
+          "node": 255,
+          "arrival_min": 234.563333,
+          "start_service_min": 234.563333,
+          "departure_min": 236.563333,
+          "load": 23700.0
+        },
+        {
+          "position": 22,
+          "node": 107,
+          "arrival_min": 243.726667,
+          "start_service_min": 243.726667,
+          "departure_min": 245.726667,
+          "load": 24700.0
+        },
+        {
+          "position": 23,
+          "node": 218,
+          "arrival_min": 248.173333,
+          "start_service_min": 248.173333,
+          "departure_min": 250.173333,
+          "load": 25900.0
+        },
+        {
+          "position": 24,
+          "node": 190,
+          "arrival_min": 260.51,
+          "start_service_min": 260.51,
+          "departure_min": 262.51,
+          "load": 26000.0
+        },
+        {
+          "position": 25,
+          "node": 253,
+          "arrival_min": 271.931667,
+          "start_service_min": 271.931667,
+          "departure_min": 273.931667,
+          "load": 27900.0
+        },
+        {
+          "position": 26,
+          "node": 214,
+          "arrival_min": 284.981667,
+          "start_service_min": 284.981667,
+          "departure_min": 286.981667,
+          "load": 29200.0
+        },
+        {
+          "position": 27,
+          "node": 78,
+          "arrival_min": 299.753333,
+          "start_service_min": 299.753333,
+          "departure_min": 301.753333,
+          "load": 29600.0
+        },
+        {
+          "position": 28,
+          "node": 80,
+          "arrival_min": 303.761667,
+          "start_service_min": 303.761667,
+          "departure_min": 305.761667,
+          "load": 29800.0
+        },
+        {
+          "position": 29,
+          "node": 79,
+          "arrival_min": 310.218333,
+          "start_service_min": 310.218333,
+          "departure_min": 312.218333,
+          "load": 30800.0
+        },
+        {
+          "position": 30,
+          "node": 74,
+          "arrival_min": 317.668333,
+          "start_service_min": 317.668333,
+          "departure_min": 319.668333,
+          "load": 31900.0
+        },
+        {
+          "position": 31,
+          "node": 225,
+          "arrival_min": 325.91,
+          "start_service_min": 325.91,
+          "departure_min": 327.91,
+          "load": 32600.0
+        },
+        {
+          "position": 32,
+          "node": 230,
+          "arrival_min": 338.8,
+          "start_service_min": 338.8,
+          "departure_min": 340.8,
+          "load": 33300.0
+        },
+        {
+          "position": 33,
+          "node": 256,
+          "arrival_min": 358.281667,
+          "start_service_min": 358.281667,
+          "departure_min": 360.281667,
+          "load": 34100.0
+        },
+        {
+          "position": 34,
+          "node": 217,
+          "arrival_min": 376.486667,
+          "start_service_min": 376.486667,
+          "departure_min": 378.486667,
+          "load": 34600.0
+        },
+        {
+          "position": 35,
+          "node": 166,
+          "arrival_min": 391.39,
+          "start_service_min": 391.39,
+          "departure_min": 393.39,
+          "load": 34700.0
+        },
+        {
+          "position": 36,
+          "node": 192,
+          "arrival_min": 400.655,
+          "start_service_min": 400.655,
+          "departure_min": 402.655,
+          "load": 35900.0
+        },
+        {
+          "position": 37,
+          "node": 201,
+          "arrival_min": 415.811667,
+          "start_service_min": 415.811667,
+          "departure_min": 417.811667,
+          "load": 36800.0
+        },
+        {
+          "position": 38,
+          "node": 269,
+          "arrival_min": 417.811667,
+          "start_service_min": 421.0,
+          "departure_min": 423.0,
+          "load": 38100.0
+        },
+        {
+          "position": 39,
+          "node": 209,
+          "arrival_min": 431.406667,
+          "start_service_min": 431.406667,
+          "departure_min": 433.406667,
+          "load": 38900.0
+        },
+        {
+          "position": 40,
+          "node": 229,
+          "arrival_min": 438.285,
+          "start_service_min": 438.285,
+          "departure_min": 440.285,
+          "load": 41400.0
+        },
+        {
+          "position": 41,
+          "node": 234,
+          "arrival_min": 452.508333,
+          "start_service_min": 452.508333,
+          "departure_min": 454.508333,
+          "load": 42500.0
+        },
+        {
+          "position": 42,
+          "node": 231,
+          "arrival_min": 457.861667,
+          "start_service_min": 457.861667,
+          "departure_min": 459.861667,
+          "load": 43800.0
+        },
+        {
+          "position": 43,
+          "node": 238,
+          "arrival_min": 463.261667,
+          "start_service_min": 463.261667,
+          "departure_min": 465.261667,
+          "load": 43900.0
+        },
+        {
+          "position": 44,
+          "node": 226,
+          "arrival_min": 474.071667,
+          "start_service_min": 474.071667,
+          "departure_min": 476.071667,
+          "load": 44500.0
+        },
+        {
+          "position": 45,
+          "node": 299,
+          "arrival_min": 479.815,
+          "start_service_min": 485.0,
+          "departure_min": 487.0,
+          "load": 45400.0
+        },
+        {
+          "position": 46,
+          "node": 291,
+          "arrival_min": 491.348333,
+          "start_service_min": 491.348333,
+          "departure_min": 493.348333,
+          "load": 46000.0
+        },
+        {
+          "position": 47,
+          "node": 0,
+          "arrival_min": 504.608333,
+          "start_service_min": 504.608333,
+          "departure_min": 504.608333,
+          "load": 46000.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "route_no": 7,
+      "nodes": [
+        0,
+        1,
+        8,
+        33,
+        27,
+        261,
+        23,
+        227,
+        32,
+        19,
+        243,
+        43,
+        287,
+        126,
+        76,
+        149,
+        148,
+        144,
+        140,
+        13,
+        14,
+        285,
+        18,
+        223,
+        119,
+        272,
+        216,
+        120,
+        196,
+        194,
+        96,
+        280,
+        203,
+        10,
+        195,
+        170,
+        157,
+        0
+      ],
+      "distance_km": 164.9421,
+      "travel_time_min": 230.475,
+      "service_time_min": 72.0,
+      "elapsed_time_min": 334.685,
+      "load": 42600.0,
+      "feasible": true,
+      "schedule": [
+        {
+          "position": 0,
+          "node": 0,
+          "arrival_min": 0.0,
+          "start_service_min": 0.0,
+          "departure_min": 0.0,
+          "load": 0.0
+        },
+        {
+          "position": 1,
+          "node": 1,
+          "arrival_min": 10.971667,
+          "start_service_min": 43.0,
+          "departure_min": 45.0,
+          "load": 900.0
+        },
+        {
+          "position": 2,
+          "node": 8,
+          "arrival_min": 48.731667,
+          "start_service_min": 48.731667,
+          "departure_min": 50.731667,
+          "load": 2300.0
+        },
+        {
+          "position": 3,
+          "node": 33,
+          "arrival_min": 59.556667,
+          "start_service_min": 59.556667,
+          "departure_min": 61.556667,
+          "load": 3700.0
+        },
+        {
+          "position": 4,
+          "node": 27,
+          "arrival_min": 63.518333,
+          "start_service_min": 63.518333,
+          "departure_min": 65.518333,
+          "load": 4800.0
+        },
+        {
+          "position": 5,
+          "node": 261,
+          "arrival_min": 70.026667,
+          "start_service_min": 70.026667,
+          "departure_min": 72.026667,
+          "load": 5900.0
+        },
+        {
+          "position": 6,
+          "node": 23,
+          "arrival_min": 78.086667,
+          "start_service_min": 78.086667,
+          "departure_min": 80.086667,
+          "load": 7400.0
+        },
+        {
+          "position": 7,
+          "node": 227,
+          "arrival_min": 81.936667,
+          "start_service_min": 81.936667,
+          "departure_min": 83.936667,
+          "load": 8600.0
+        },
+        {
+          "position": 8,
+          "node": 32,
+          "arrival_min": 85.521667,
+          "start_service_min": 85.521667,
+          "departure_min": 87.521667,
+          "load": 10300.0
+        },
+        {
+          "position": 9,
+          "node": 19,
+          "arrival_min": 94.245,
+          "start_service_min": 94.245,
+          "departure_min": 96.245,
+          "load": 12500.0
+        },
+        {
+          "position": 10,
+          "node": 243,
+          "arrival_min": 104.831667,
+          "start_service_min": 104.831667,
+          "departure_min": 106.831667,
+          "load": 13700.0
+        },
+        {
+          "position": 11,
+          "node": 43,
+          "arrival_min": 113.15,
+          "start_service_min": 113.15,
+          "departure_min": 115.15,
+          "load": 14900.0
+        },
+        {
+          "position": 12,
+          "node": 287,
+          "arrival_min": 126.645,
+          "start_service_min": 126.645,
+          "departure_min": 128.645,
+          "load": 16100.0
+        },
+        {
+          "position": 13,
+          "node": 126,
+          "arrival_min": 138.188333,
+          "start_service_min": 138.188333,
+          "departure_min": 140.188333,
+          "load": 17100.0
+        },
+        {
+          "position": 14,
+          "node": 76,
+          "arrival_min": 146.358333,
+          "start_service_min": 146.358333,
+          "departure_min": 148.358333,
+          "load": 18600.0
+        },
+        {
+          "position": 15,
+          "node": 149,
+          "arrival_min": 163.633333,
+          "start_service_min": 163.633333,
+          "departure_min": 165.633333,
+          "load": 19400.0
+        },
+        {
+          "position": 16,
+          "node": 148,
+          "arrival_min": 166.508333,
+          "start_service_min": 166.508333,
+          "departure_min": 168.508333,
+          "load": 20600.0
+        },
+        {
+          "position": 17,
+          "node": 144,
+          "arrival_min": 169.685,
+          "start_service_min": 169.685,
+          "departure_min": 171.685,
+          "load": 21400.0
+        },
+        {
+          "position": 18,
+          "node": 140,
+          "arrival_min": 175.48,
+          "start_service_min": 175.48,
+          "departure_min": 177.48,
+          "load": 22600.0
+        },
+        {
+          "position": 19,
+          "node": 13,
+          "arrival_min": 186.001667,
+          "start_service_min": 186.001667,
+          "departure_min": 188.001667,
+          "load": 24400.0
+        },
+        {
+          "position": 20,
+          "node": 14,
+          "arrival_min": 203.253333,
+          "start_service_min": 203.253333,
+          "departure_min": 205.253333,
+          "load": 26200.0
+        },
+        {
+          "position": 21,
+          "node": 285,
+          "arrival_min": 205.888333,
+          "start_service_min": 205.888333,
+          "departure_min": 207.888333,
+          "load": 26900.0
+        },
+        {
+          "position": 22,
+          "node": 18,
+          "arrival_min": 210.065,
+          "start_service_min": 210.065,
+          "departure_min": 212.065,
+          "load": 27700.0
+        },
+        {
+          "position": 23,
+          "node": 223,
+          "arrival_min": 212.811667,
+          "start_service_min": 212.811667,
+          "departure_min": 214.811667,
+          "load": 28500.0
+        },
+        {
+          "position": 24,
+          "node": 119,
+          "arrival_min": 223.878333,
+          "start_service_min": 223.878333,
+          "departure_min": 225.878333,
+          "load": 29500.0
+        },
+        {
+          "position": 25,
+          "node": 272,
+          "arrival_min": 227.818333,
+          "start_service_min": 228.0,
+          "departure_min": 230.0,
+          "load": 30500.0
+        },
+        {
+          "position": 26,
+          "node": 216,
+          "arrival_min": 230.871667,
+          "start_service_min": 230.871667,
+          "departure_min": 232.871667,
+          "load": 30600.0
+        },
+        {
+          "position": 27,
+          "node": 120,
+          "arrival_min": 233.681667,
+          "start_service_min": 233.681667,
+          "departure_min": 235.681667,
+          "load": 32700.0
+        },
+        {
+          "position": 28,
+          "node": 196,
+          "arrival_min": 249.345,
+          "start_service_min": 249.345,
+          "departure_min": 251.345,
+          "load": 33300.0
+        },
+        {
+          "position": 29,
+          "node": 194,
+          "arrival_min": 258.19,
+          "start_service_min": 258.19,
+          "departure_min": 260.19,
+          "load": 34600.0
+        },
+        {
+          "position": 30,
+          "node": 96,
+          "arrival_min": 264.928333,
+          "start_service_min": 264.928333,
+          "departure_min": 266.928333,
+          "load": 36100.0
+        },
+        {
+          "position": 31,
+          "node": 280,
+          "arrival_min": 274.601667,
+          "start_service_min": 274.601667,
+          "departure_min": 276.601667,
+          "load": 36900.0
+        },
+        {
+          "position": 32,
+          "node": 203,
+          "arrival_min": 283.72,
+          "start_service_min": 283.72,
+          "departure_min": 285.72,
+          "load": 38400.0
+        },
+        {
+          "position": 33,
+          "node": 10,
+          "arrival_min": 291.493333,
+          "start_service_min": 291.493333,
+          "departure_min": 293.493333,
+          "load": 40100.0
+        },
+        {
+          "position": 34,
+          "node": 195,
+          "arrival_min": 300.378333,
+          "start_service_min": 300.378333,
+          "departure_min": 302.378333,
+          "load": 41000.0
+        },
+        {
+          "position": 35,
+          "node": 170,
+          "arrival_min": 315.346667,
+          "start_service_min": 315.346667,
+          "departure_min": 317.346667,
+          "load": 42000.0
+        },
+        {
+          "position": 36,
+          "node": 157,
+          "arrival_min": 331.541667,
+          "start_service_min": 331.541667,
+          "departure_min": 333.541667,
+          "load": 42600.0
+        },
+        {
+          "position": 37,
+          "node": 0,
+          "arrival_min": 334.685,
+          "start_service_min": 334.685,
+          "departure_min": 334.685,
+          "load": 42600.0
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "policy_trials": [
+    {
+      "seed_policy": "earliest_due",
+      "runtime_sec": 0.705466,
+      "feasible": true,
+      "vehicles": 7,
+      "distance_km": 1551.9811000000002,
+      "travel_time_min": 2173.9516666666664,
+      "service_time_min": 600.0,
+      "elapsed_time_min": 3205.8366666666666,
+      "served_customers": 300,
+      "expected_customers": 300,
+      "capacity_valid": true,
+      "time_window_valid": true,
+      "route_return_valid": true,
+      "unique_service_valid": true,
+      "errors": []
+    },
+    {
+      "seed_policy": "farthest",
+      "runtime_sec": 0.733621,
+      "feasible": true,
+      "vehicles": 9,
+      "distance_km": 1559.2513999999999,
+      "travel_time_min": 2141.325,
+      "service_time_min": 600.0,
+      "elapsed_time_min": 4364.764999999999,
+      "served_customers": 300,
+      "expected_customers": 300,
+      "capacity_valid": true,
+      "time_window_valid": true,
+      "route_return_valid": true,
+      "unique_service_valid": true,
+      "errors": []
+    },
+    {
+      "seed_policy": "largest_demand",
+      "runtime_sec": 0.666855,
+      "feasible": true,
+      "vehicles": 10,
+      "distance_km": 1721.8537,
+      "travel_time_min": 2382.7266666666665,
+      "service_time_min": 600.0,
+      "elapsed_time_min": 4388.333333333334,
+      "served_customers": 300,
+      "expected_customers": 300,
+      "capacity_valid": true,
+      "time_window_valid": true,
+      "route_return_valid": true,
+      "unique_service_valid": true,
+      "errors": []
+    },
+    {
+      "seed_policy": "earliest_ready",
+      "runtime_sec": 0.659966,
+      "feasible": true,
+      "vehicles": 11,
+      "distance_km": 1415.5235000000002,
+      "travel_time_min": 2040.5916666666667,
+      "service_time_min": 600.0,
+      "elapsed_time_min": 4640.74,
+      "served_customers": 300,
+      "expected_customers": 300,
+      "capacity_valid": true,
+      "time_window_valid": true,
+      "route_return_valid": true,
+      "unique_service_valid": true,
+      "errors": []
+    }
+  ]
+}
