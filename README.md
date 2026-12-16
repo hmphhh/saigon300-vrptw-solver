@@ -31,7 +31,25 @@ saigon300-vrptw-solver/
 ```bash
 pip install -r requirements.txt
 python3 -m pytest -v
+python3 -m src.compare
 ```
+
+## BIH Verification Results (vs. Paper Tables 6–7)
+
+All **56/56** Saigon 300 instances are feasible and match the paper's published BIH baseline with **0 difference** across vehicles, distance, and travel time:
+
+| Family | Instances | Feasible | Matched | Vehicles (Ours / Paper) | Distance km (Ours / Paper) | Travel Time min (Ours / Paper) |
+|---|---:|---:|---:|---:|---:|---:|
+| C1 | 9 | 9/9 | 9/9 | 34.44 / 34.44 | 1,692.28 / 1,692.28 | 2,295.48 / 2,295.48 |
+| C2 | 8 | 8/8 | 8/8 | 10.38 / 10.38 | 1,244.24 / 1,244.24 | 1,871.45 / 1,871.45 |
+| R1 | 12 | 12/12 | 12/12 | 30.58 / 30.58 | 2,174.24 / 2,174.24 | 2,968.85 / 2,968.85 |
+| R2 | 11 | 11/11 | 11/11 | 6.36 / 6.36 | 1,514.75 / 1,514.75 | 2,207.86 / 2,207.86 |
+| RC1 | 8 | 8/8 | 8/8 | 30.00 / 30.00 | 1,791.89 / 1,791.89 | 2,454.81 / 2,454.81 |
+| RC2 | 8 | 8/8 | 8/8 | 7.88 / 7.88 | 1,357.17 / 1,357.17 | 1,932.15 / 1,932.15 |
+| **OVERALL** | **56** | **56/56** | **56/56** | **20.23 / 20.23** | **1,663.04 / 1,663.04** | **2,332.84 / 2,332.84** |
+
+- Per-instance comparison: [`output/comparison_56_instances.csv`](output/comparison_56_instances.csv)
+- Per-family summary: [`output/comparison_by_family.csv`](output/comparison_by_family.csv)
 
 ## Branches
 

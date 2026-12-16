@@ -17,6 +17,8 @@ venv/
 Thumbs.db
 
 # Generated outputs & local papers
-output/
+output/*
+!output/comparison_56_instances.csv
+!output/comparison_by_family.csv
 *.log
 *.pdf
